@@ -42,12 +42,22 @@ Amazon says every future stick will be Vega, so stock up on Fire OS models for f
   on Fire OS. Kodi itself is a general media player, but keep the Downloader route in your
   pocket and expect this to tighten over time.
 
-## GitHub hosting setup (chosen Dec 3, 2026)
-1. Create a public GitHub repo (suggested name: kodi-family-repo).
-2. Upload this whole folder to it (drag-and-drop in the browser works, or git push).
-3. Repo Settings > Pages > Source: "GitHub Actions".
-4. Your repo URL becomes: https://<your-username>.github.io/kodi-family-repo/
-5. Put that URL into repository.neilfamily/addon.xml (replace YOUR-HOST.example.com/kodi),
-   re-zip it as repository.neilfamily-1.0.0.zip, and push.
-6. Publishing updates from then on: drop the addon folder into addons_src/, push to main.
-   The workflow rebuilds addons.xml and redeploys Pages automatically. Sticks pull on next check.
+## GitHub hosting setup (done Dec 3, 2026)
+Live at https://waitandsee4.github.io/kodi-family-repo/ (repo: github.com/waitandsee4/kodi-family-repo).
+Publishing updates: drop the addon folder into addons_src/, push to main.
+The workflow rebuilds addons.xml and redeploys Pages automatically. Sticks pull on next check.
+
+## What's in the Neil Family Repo (Dec 3, 2026)
+The family repo carries the official repository installers for Neil's lineup, so every
+stick installs the same sources and each addon keeps updating from its own developer:
+- Diggz Repository — Diggz Xenon build via Chef Wizard (Program add-ons)
+- Umbrella Repository — Umbrella (movies/TV, debrid)
+- kodifitzwell Repository — POV (movies/TV, debrid)
+- The Crew Repo — The Crew + Daddylive
+- arkane14 Repository — DLTV (DaddyLive's maintained successor, live sports/TV)
+- The Red Repo — Red Light (Fen Light's maintained successor; Fen Light itself was pulled by its dev)
+- CocoScrapers Repository — scraper module Umbrella and Red Light need (Program add-ons > CocoScrapers Module)
+
+Fresh-stick install order: install repository.neilfamily-1.0.0.zip, then from Neil Family Repo
+install each repository above, then install the addons from their own repos. Trakt and debrid
+sign-ins are per stick (authorize inside each addon).
