@@ -44,7 +44,12 @@ def main():
                     z.write(full, arc)
         shutil.copy(xml_path, os.path.join(out_dir, "addon.xml"))
         with open(xml_path, encoding="utf-8") as f:
-            entries.append(f.read().strip())
+            entry = f.read().strip()
+        # Strip the XML declaration and leading comments: addons.xml wraps each
+        # addon in one document, and a nested <?xml ...?> makes it invalid.
+        entry = re.sub(r"^\s*<\?xml[^>]*\?>\s*", "", entry)
+        entry = re.sub(r"^\s*(<!--.*?-->\s*)+", "", entry, flags=re.S)
+        entries.append(entry.strip())
         print(f"packaged {addon_id} {version}")
     addons_xml = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<addons>\n' + "\n".join(entries) + "\n</addons>\n"
     with open(os.path.join(OUT, "addons.xml"), "w", encoding="utf-8") as f:
