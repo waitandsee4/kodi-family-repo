@@ -61,6 +61,8 @@ stick installs the same sources and each addon keeps updating from its own devel
 - Magnetic Repo — Mad Titan Sports (live sports, replays, highlights)
 - Chains Repository — The Chains (all-in-one; Chain Reaction's successor), The Gears, Ghost, Homelander
 - JewRepo — Scrubs V2 (free-links movies/TV, no debrid needed)
+- a4kSubtitles Repository — A4K Subtitles (subtitle finder)
+- cMaN's Wizard Repository — EZ Maintenance+ (cache/package cleanup)
 
 Fresh-stick install order: install repository.neilfamily-1.0.0.zip, then from Neil Family Repo
 install each repository above, then install the addons from their own repos. Trakt and debrid
