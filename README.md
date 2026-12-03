@@ -57,6 +57,10 @@ stick installs the same sources and each addon keeps updating from its own devel
 - arkane14 Repository — DLTV (DaddyLive's maintained successor, live sports/TV)
 - The Red Repo — Red Light (Fen Light's maintained successor; Fen Light itself was pulled by its dev)
 - CocoScrapers Repository — scraper module Umbrella and Red Light need (Program add-ons > CocoScrapers Module)
+- Loop Repository — The Loop (live sports schedules, Fight Zone, replays)
+- Magnetic Repo — Mad Titan Sports (live sports, replays, highlights)
+- Chains Repository — The Chains (all-in-one; Chain Reaction's successor), The Gears, Ghost, Homelander
+- JewRepo — Scrubs V2 (free-links movies/TV, no debrid needed)
 
 Fresh-stick install order: install repository.neilfamily-1.0.0.zip, then from Neil Family Repo
 install each repository above, then install the addons from their own repos. Trakt and debrid
